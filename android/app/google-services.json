@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "801298557421",
+    "firebase_url": "https://sep-fire-default-rtdb.firebaseio.com",
+    "project_id": "sep-fire",
+    "storage_bucket": "sep-fire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801298557421:android:e5bf4074631f5e3fc9dfe4",
+        "android_client_info": {
+          "package_name": "com.example.sept_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "801298557421-6ilv4j43u55onsco3cu4ujgdrsa2q93d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sept_firebase",
+            "certificate_hash": "273a7d689a8beb30bcf794253bd3b561aa9a67bd"
+          }
+        },
+        {
+          "client_id": "801298557421-21cvqsk356etvjbrammvimrdn5686gde.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY4TJ6I7NwrDjJc6lX6NI-6x1vSfu5HzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "801298557421-21cvqsk356etvjbrammvimrdn5686gde.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "801298557421-5jfi8avm36p575jrjr0lvc3cfrbq7pp3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.septFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
