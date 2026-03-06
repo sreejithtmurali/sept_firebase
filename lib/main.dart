@@ -3,6 +3,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:sept_firebase/login.dart';
 import 'package:sept_firebase/notificationservice.dart';
 import 'package:sept_firebase/register.dart';
+import 'package:sept_firebase/phone_auth.dart';
 import 'add_user.dart';
 import 'firebase_options.dart';
 
@@ -26,12 +27,12 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home: AddUser(),
-      // initialRoute: '/',
-      // routes: {
-      //   '/': (context) => const Login(),
-      //   '/register': (context) => const Register(),
-      // },
+      initialRoute: '/phone',
+      routes: {
+        '/': (context) => const PhoneAuth(),
+        '/register': (context) => const Register(),
+        '/phone': (context) => const PhoneAuth(),
+      },
     );
   }
 }
